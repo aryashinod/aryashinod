@@ -5,13 +5,12 @@ applied cryptography and blockchain data-sharing systems, with hands-on
 experience across the ML/DL lifecycle — from data preprocessing to
 production-facing deployment.
 
-- 🎓 M.Tech CSE (Information Security), NIT Calicut — *expected 2027*
-- 🎓 B.Tech CSE, Amal Jyothi College of Engineering — *2023*
-- 🏆 Best Paper Award, IEEE ICCPCT 2023
-- 🔭 Currently working on a verifiable hybrid proxy re-signcryption scheme
+-  M.Tech CSE (Information Security), NIT Calicut — *expected 2027*
+-  B.Tech CSE, Amal Jyothi College of Engineering — *2023*
+-  Best Paper Award, IEEE ICCPCT 2023
+-  Currently working on a verifiable hybrid proxy re-signcryption scheme
   for blockchain-anchored IoT data sharing
-- 🌱 Actively interviewing for software engineering roles — 2027 campus
-  placement cycle
+
 
 ---
 
